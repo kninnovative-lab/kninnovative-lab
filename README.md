@@ -1,3 +1,7 @@
+![Kali Linux](https://img.shields.io/badge/Kali-Linux-blue?logo=linux)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Learning-red)
+![GitHub](https://img.shields.io/badge/GitHub-Active-black?logo=github)
+
 <h1 align="center">👋 Hi, I'm Vel Ganesh</h1>
 <h3 align="center">🔐 Cybersecurity Enthusiast | Linux Automation | Networking</h3>
 
